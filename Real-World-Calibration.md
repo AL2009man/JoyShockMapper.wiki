@@ -6,7 +6,7 @@ For 3D games where the mouse directly controls the camera, REAL\_WORLD\_CALIBRAT
 
 For 2D games where the mouse directly controls an on-screen cursor, REAL\_WORLD\_CALIBRATION is a multiplier to turn a given fraction of a full turn into a mouse input that moves the same fraction of the full width of the screen (at 1920x1080 resolution in games where resolution affects cursor speed relative to the size of the screen).
 
-# 5.1 Prerequisites
+# Prerequisites
 
 Before we get into how to accurately calculate a good REAL\_WORLD\_CALIBRATION value for a given game, we first need to address two other things that can affect mouse sensitivity:
 
@@ -29,7 +29,7 @@ In summary, when preparing to share a configuration file for others to use, plea
 
 Once you've done this, you're ready to **calculate your game's REAL\_WORLD\_CALIBRATION value**.
 
-# 5.2 Calculating the real world calibration in a 3D game
+# Calculating the real world calibration in a 3D game
 
 For *3D games where the mouse directly controls the camera*, the most accurate way to calculate a good REAL\_WORLD\_CALIBRATION value is to enable *flick stick* along with a first-guess REAL\_WORLD\_CALIBRATION value like so:
 
@@ -56,7 +56,7 @@ If you want to be even more precise, you can do more than one turn. If, for exam
 
 You can do this with non-integer turns, as well, such as 0.5 for a half turn.
 
-# 5.3 Calculating the real world calibration in a 2D game
+# Calculating the real world calibration in a 2D game
 
 For *2D games where the mouse directly controls an on-screen cursor*, *flick stick* doesn't have a practical use in general gameplay, but it's still the most useful way to calculate your REAL\_WORLD\_CALIBRATION value. Again, make sure your IN\_GAME\_SENS and COUNTER\_OS\_MOUSE\_SPEED are set as needed, and then we'll start by enabling *flick stick* alongside a first guess at the REAL\_WORLD\_CALIBRATION.
 
