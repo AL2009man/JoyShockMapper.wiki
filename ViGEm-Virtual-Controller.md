@@ -1,6 +1,6 @@
 JoyShockMapper can create a virtual xbox or DS4 controller thanks to Nefarius' ViGEm Bus and ViGEm Client softwares. The former needs to be installed by the user before the latter can be used. Once installed, you can set which virtual device you desire to create for each connected device using the command ```VIRTUAL_CONTROLLER = XBOX``` or ```VIRTUAL_CONTROLLER = DS4```. The default value is ```NONE```, which is no virtual controller at all. Rumble will then work on DS4 controllers, but obviously support is game dependant. Using virtual controllers is most likely to work well only if whitelisting is active (HIDGuardian/HIDCerberus), in order to hide the original controller entry from the game and only expose the virtual one. Funny thing to note is that hiding DS4s with HIDGuardian will also hide the virtual DS4 from ViGEm, since Windows cannot tell the virtual controller form the physical one.
 
-# 6.1 Xbox bindings
+# Xbox bindings
 If you have set the virtual controller to the xbox scheme, then the following becomes available to you:
 * **New digital bindings**
 ```
@@ -82,7 +82,7 @@ L+R = X_RS # I don't like to stick click often
 MOTION_STICK_MODE = RIGHT_STICK # Gyro driving
 ```
 
-# 6.2 DS4 bindings
+# DS4 bindings
 
 ViGEm also the ability to emulate a Dualshock 4 controller. This can allow you to use a switch pro as a DS4 in a game that has this support built in for example. Setting the virtual controller to DS4 enables the use of these features as well. Take note that these names are aliases to the xbox names, so the logs might display the other label.
 
@@ -137,7 +137,7 @@ ZR_MODE = PS_R2
 
 If there is multiple sources of analog data (such as a trigger and a digital binding) the two sources will add up and clamp within the limit of the data. Soft and full pull chords will still be available for use and for the gyro button.
 
-# 6.3 Virtual Controller Gyro
+# Virtual Controller Gyro
 While the virtual controller can't output gyro, JoyShockMapper can convert gyro input to stick output. For example:
 ```
 GYRO_OUTPUT = RIGHT_STICK
