@@ -1,5 +1,3 @@
-### 2. Analog Triggers
-
 #### 2.1 Analog to digital
 
 The following section does not apply to Joycons and Switch Pro controllers because they only have digital triggers.
