@@ -95,7 +95,7 @@ HOME = "Autoload/GTA5/GTA_driving.txt" # That file should bind HOME to loading t
 Take note that the command bound in this way cannot contain quotation marks, and thus cannot contain the binding of a command itself. In this case, you should put the command in a file and load that file.
 
 
-#### 1.1 Tap & Hold
+# 1.1 Tap & Hold
 
 Since a keyboard has many more inputs available than most controllers, console games will often map multiple actions to the same button while the PC version has those actions mapped to different keys. In order to fit keyboard mappings onto a controller, JoyShockMapper allows you to map taps and holds of a button to different keyboard/mouse inputs. So let's take that same game and make it so we can tap □ to 'reload' or hold □ to 'use':
 
@@ -113,7 +113,7 @@ The time to hold the button before enabling the hold binding can be changed by a
 
 See the tap press and hold press event modifiers below for more details on how keybinds are applied.
 
-#### 1.2 Binding Modifiers
+# 1.2 Binding Modifiers
 
 Taps and holds are the most common bindings used on a controller. But sometimes, you will find the need to require bindings that are somewhat more complicated, either because you want to work around an in-game behaviour, or you want to create some unusual key press combination. In any case, JoyShockMapper allows you to highly customize how mappings are assigned to your button through binding modifiers.
 
@@ -169,7 +169,7 @@ g: tap release
 Events a, b, c, d and e have an Instant Release event attached to them 40ms after they occur.
 ```
 
-#### 1.3 Simultaneous Press
+# 1.3 Simultaneous Press
 JoyShockMapper additionally allows you to map simultaneous button presses to different mappings. For example you can bind character abilities on your bumpers and an ultimate ability on both like this:
 
 ```
@@ -182,7 +182,7 @@ To enable a simultaneous binding, both buttons need to be pressed within a very 
 
 The time window in which both buttons need to be pressed can be changed by assigning a different number of milliseconds to ```SIM_PRESS_WINDOW```. This setting cannot be changed by modeshift (covered later).
 
-#### 1.4 Chorded Press
+# 1.4 Chorded Press
 Chorded press works differently from Simultaneous Press, despite being similar at first blush. A chorded press mapping allows you to override a button mapping when the chord button is down. This enables a world of different practical combinations, allowing you to have contextual bindings. Here's an example for Left 4 Dead 2, that would enable you to equip items without lifting the thumb from the left stick.
 
 ```
@@ -200,7 +200,7 @@ L,N = F # Flashlight
 
 A button can be chorded with multiple other buttons. In this case, the latest chord takes precedence over previous chords. This can be understood as a stack of layers being put on top of the binding each time a chord is pressed, where only the top one is active. Notice that you don't need to have NONE as a binding : the chord binding could very well be bound to a button that brings up a weapon wheel for example.
 
-#### 1.5 Double Press
+# 1.5 Double Press
 You can also assign the double press of a button to a different binding. Double press notation is the same as chorded button notation, except the button is chorded with itself. It supports taps & holds and modifiers like all previous entries.
 
 The double press binding is applied when a down press occurs within 150 milliseconds from a previous down press. The regular binding will apply any on press event on the first press, but will only apply the tap binding if the second press is ommitted and with a delay. The double press binding also supports tap & hold bindings as well as modifiers. The time window in which to perform the double press can be changed by assigning a different number of milliseconds to ```DBL_PRESS_WINDOW```.
@@ -216,7 +216,7 @@ E = C'         # Crouch
 E,E = Z        # Don't crouch but go prone
 ```
 
-#### 1.6 Gyro Button
+# 1.6 Gyro Button
 Lastly, there is one digital input that works differently, because it can overlap with any other input. Well, two inputs, but you'll use at most one of them in a given configuration:
 
 ```
