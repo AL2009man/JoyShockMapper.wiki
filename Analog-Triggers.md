@@ -1,6 +1,6 @@
-# Analog to digital
-
 The following section does not apply to Joycons and Switch Pro controllers because they only have digital triggers.
+
+# Analog to digital
 
 Analog triggers report a value between 0% and 100% representing how far you are pulling the trigger. Binding a digital button to an analog trigger is done using a threashold value. The button press is sent when the trigger value crosses the threashold value, sitting between 0% and 100%. The default threashold value is 0, meaning the slightest press of the trigger sends the button press. This is great for responsiveness, but could result in accidental presses. The threashold can be customized by running the following command:
 
