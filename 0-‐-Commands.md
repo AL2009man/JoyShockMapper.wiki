@@ -1,5 +1,3 @@
-Welcome to the JoyShockMapper wiki!
-
 Commands can be executed by simply typing them into the JoyShockMapper console windows and hitting 'enter'. You can see the list of all available commands by entering ```HELP```, or all commands containing STICK by typing ```HELP STICK``` for example. Since there's a quite a lot of them, they are organized in this document by what part of the controller or software they affect.
 
 Commands can *mostly* be split into 8 categories:
